@@ -1,7 +1,7 @@
 {
   "name": "cs2-pulse",
   "version": "1.0.0",
-  "description": "Review CS2 matches, practice recorded routes and save personal goals with your Steam account.",
+  "description": "Review CS2 matches, practice role-specific routes and save personal goals with your Steam account.",
   "mcpServers": {
     "cs2-pulse": {
       "httpUrl": "https://cs2.goatwatch.media/mcp",
