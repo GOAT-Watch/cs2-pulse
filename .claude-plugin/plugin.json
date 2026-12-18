@@ -1,0 +1,10 @@
+{
+  "name": "cs2-pulse",
+  "version": "1.0.0",
+  "description": "Review CS2 matches, practice recorded routes and save personal goals with your Steam account.",
+  "author": {
+    "name": "Opinionated Limited",
+    "email": "paul@opinionated.studio"
+  },
+  "homepage": "https://cs2.goatwatch.media/"
+}
